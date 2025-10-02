@@ -524,7 +524,7 @@ class _HomePageState extends State<HomePage> {
                   ],
                 ),
               ), //Our Categories
-            ],
+            ], //Our trainer is a fucker
           ),
         ),
       ),
